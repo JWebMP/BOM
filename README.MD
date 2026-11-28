@@ -60,7 +60,7 @@ dependencies {
 - **Ecosystem-wide alignment** — core, client, testlib, plugins, connectors, and build tools all move in lockstep
 - **No version conflicts** — guarantees that all JWebMP modules are compiled and tested together
 - **Plugin-friendly** — any JWebMP plugin (AG Grid, Web Awesome, Chart.js, FullCalendar, Angular, etc.) can be added by `groupId:artifactId` alone
-- **Works with GuicedEE BOMs** — designed to be imported alongside `guicedee-bom`, `standalone-bom`, and `jakarta-bom`
+- **Works with GuicedEE BOMs** — designed to be imported alongside `bom`, `standalone-bom`, and `jakarta-bom`
 
 ## 📋 Managed Artifacts
 
@@ -138,7 +138,7 @@ For full stack projects, import these BOMs alongside the JWebMP BOM:
 
     <!-- GuicedEE platform (Guice, Vert.x, Jackson, etc.) -->
     <dependency>
-      <groupId>com.guicedee</groupId>
+      <groupId>guiced.net</groupId>
       <artifactId>standalone-bom</artifactId>
       <version>${guicedee.version}</version>
       <type>pom</type>
@@ -147,7 +147,7 @@ For full stack projects, import these BOMs alongside the JWebMP BOM:
 
     <!-- Jakarta EE APIs -->
     <dependency>
-      <groupId>com.guicedee</groupId>
+      <groupId>guiced.net</groupId>
       <artifactId>jakarta-bom</artifactId>
       <version>${guicedee.version}</version>
       <type>pom</type>
