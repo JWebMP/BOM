@@ -42,7 +42,7 @@
     <properties>
         <project.scm.nameUrl>/JWebMP/BOM</project.scm.nameUrl>
         <project.scm.packages>/JWebMP/Packages</project.scm.packages>
-        <guicedee.version>2.7.0-SNAPSHOT</guicedee.version>
+        <guiced.version>2.7.0-SNAPSHOT</guiced.version>
         <jwebmp.version>2.0.3-SNAPSHOT</jwebmp.version>
     </properties>
 
@@ -79,7 +79,7 @@
             <dependency>
                 <groupId>guiced.net</groupId>
                 <artifactId>inject</artifactId>
-                <version>${guicedee.version}</version>
+                <version>${guiced.version}</version>
             </dependency>
 
             <!-- ═══════════════════════════════════════════════════════════════ -->

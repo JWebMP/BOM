@@ -131,7 +131,7 @@ For full stack projects, import these BOMs alongside the JWebMP BOM:
     <dependency>
       <groupId>com.jwebmp</groupId>
       <artifactId>jwebmp-bom</artifactId>
-      <version>${guicedee.version}</version>
+      <version>${guiced.version}</version>
       <type>pom</type>
       <scope>import</scope>
     </dependency>
@@ -140,7 +140,7 @@ For full stack projects, import these BOMs alongside the JWebMP BOM:
     <dependency>
       <groupId>guiced.net</groupId>
       <artifactId>standalone-bom</artifactId>
-      <version>${guicedee.version}</version>
+      <version>${guiced.version}</version>
       <type>pom</type>
       <scope>import</scope>
     </dependency>
@@ -149,7 +149,7 @@ For full stack projects, import these BOMs alongside the JWebMP BOM:
     <dependency>
       <groupId>guiced.net</groupId>
       <artifactId>jakarta-bom</artifactId>
-      <version>${guicedee.version}</version>
+      <version>${guiced.version}</version>
       <type>pom</type>
       <scope>import</scope>
     </dependency>
