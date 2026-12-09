@@ -249,12 +249,6 @@
 
             <dependency>
                 <groupId>com.jwebmp.plugins</groupId>
-                <artifactId>themify-icons</artifactId>
-                <version>${jwebmp.version}</version>
-            </dependency>
-
-            <dependency>
-                <groupId>com.jwebmp.plugins</groupId>
                 <artifactId>material-icons</artifactId>
                 <version>${jwebmp.version}</version>
             </dependency>
