@@ -409,6 +409,92 @@
                 <version>${jwebmp.version}</version>
             </dependency>
 
+            <!-- Ported and qualified under Project 12 (#76) -->
+
+            <dependency>
+                <groupId>com.jwebmp.plugins</groupId>
+                <artifactId>ionicons</artifactId>
+                <version>${jwebmp.version}</version>
+            </dependency>
+
+            <dependency>
+                <groupId>com.jwebmp.plugins</groupId>
+                <artifactId>pace</artifactId>
+                <version>${jwebmp.version}</version>
+            </dependency>
+
+            <dependency>
+                <groupId>com.jwebmp.plugins</groupId>
+                <artifactId>ion-range-slider</artifactId>
+                <version>${jwebmp.version}</version>
+            </dependency>
+
+            <dependency>
+                <groupId>com.jwebmp.plugins</groupId>
+                <artifactId>ng-select</artifactId>
+                <version>${jwebmp.version}</version>
+            </dependency>
+
+            <dependency>
+                <groupId>com.jwebmp.plugins</groupId>
+                <artifactId>angular-colorpicker</artifactId>
+                <version>${jwebmp.version}</version>
+            </dependency>
+
+            <dependency>
+                <groupId>com.jwebmp.plugins</groupId>
+                <artifactId>modernizr</artifactId>
+                <version>${jwebmp.version}</version>
+            </dependency>
+
+            <dependency>
+                <groupId>com.jwebmp.plugins</groupId>
+                <artifactId>leaflet</artifactId>
+                <version>${jwebmp.version}</version>
+            </dependency>
+
+            <dependency>
+                <groupId>com.jwebmp.plugins</groupId>
+                <artifactId>simple-bar</artifactId>
+                <version>${jwebmp.version}</version>
+            </dependency>
+
+            <dependency>
+                <groupId>com.jwebmp.plugins</groupId>
+                <artifactId>jstree</artifactId>
+                <version>${jwebmp.version}</version>
+            </dependency>
+
+            <dependency>
+                <groupId>com.jwebmp.plugins</groupId>
+                <artifactId>jq-layout</artifactId>
+                <version>${jwebmp.version}</version>
+            </dependency>
+
+            <dependency>
+                <groupId>com.jwebmp.plugins</groupId>
+                <artifactId>angular-file-upload</artifactId>
+                <version>${jwebmp.version}</version>
+            </dependency>
+
+            <dependency>
+                <groupId>com.jwebmp.plugins</groupId>
+                <artifactId>quick-forms</artifactId>
+                <version>${jwebmp.version}</version>
+            </dependency>
+
+            <dependency>
+                <groupId>com.jwebmp.plugins</groupId>
+                <artifactId>quick-forms-annotations</artifactId>
+                <version>${jwebmp.version}</version>
+            </dependency>
+
+            <dependency>
+                <groupId>com.jwebmp.plugins</groupId>
+                <artifactId>ipgeography</artifactId>
+                <version>${jwebmp.version}</version>
+            </dependency>
+
         </dependencies>
     </dependencyManagement>
 
