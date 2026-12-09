@@ -443,12 +443,6 @@
 
             <dependency>
                 <groupId>com.jwebmp.plugins</groupId>
-                <artifactId>modernizr</artifactId>
-                <version>${jwebmp.version}</version>
-            </dependency>
-
-            <dependency>
-                <groupId>com.jwebmp.plugins</groupId>
                 <artifactId>leaflet</artifactId>
                 <version>${jwebmp.version}</version>
             </dependency>
@@ -486,12 +480,6 @@
             <dependency>
                 <groupId>com.jwebmp.plugins</groupId>
                 <artifactId>quick-forms-annotations</artifactId>
-                <version>${jwebmp.version}</version>
-            </dependency>
-
-            <dependency>
-                <groupId>com.jwebmp.plugins</groupId>
-                <artifactId>ipgeography</artifactId>
                 <version>${jwebmp.version}</version>
             </dependency>
 
