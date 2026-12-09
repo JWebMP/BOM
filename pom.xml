@@ -283,12 +283,6 @@
 
             <dependency>
                 <groupId>com.jwebmp.plugins</groupId>
-                <artifactId>c3</artifactId>
-                <version>${jwebmp.version}</version>
-            </dependency>
-
-            <dependency>
-                <groupId>com.jwebmp.plugins</groupId>
                 <artifactId>d3</artifactId>
                 <version>${jwebmp.version}</version>
             </dependency>
