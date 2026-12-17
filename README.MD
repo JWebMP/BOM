@@ -138,7 +138,7 @@ For full stack projects, import these BOMs alongside the JWebMP BOM:
 
     <!-- Guiced platform (Guice, Vert.x, Jackson, etc.) -->
     <dependency>
-      <groupId>guiced.net</groupId>
+      <groupId>com.guicedee</groupId>
       <artifactId>standalone-bom</artifactId>
       <version>${guiced.version}</version>
       <type>pom</type>
@@ -147,7 +147,7 @@ For full stack projects, import these BOMs alongside the JWebMP BOM:
 
     <!-- Jakarta EE APIs -->
     <dependency>
-      <groupId>guiced.net</groupId>
+      <groupId>com.guicedee</groupId>
       <artifactId>jakarta-bom</artifactId>
       <version>${guiced.version}</version>
       <type>pom</type>
